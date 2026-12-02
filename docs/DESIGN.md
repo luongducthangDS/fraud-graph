@@ -1,7 +1,7 @@
 # Design (không có UI: định dạng đầu ra)
 
 ## API (JSON)
-- `POST /score`: nhận giao dịch mới (đặc trưng local + danh sách input ids), trả điểm tầng 1, điểm cuối, cờ cảnh báo theo ngưỡng (mặc định 0,24, ghi đè bằng `FG_THRESHOLD`).
+- `POST /score`: nhận 165 đặc trưng Elliptic và danh sách input ids, trả điểm cuối và cờ cảnh báo theo ngưỡng (mặc định 0,24, ghi đè bằng `FG_THRESHOLD`). Bộ cột này gồm cả tổng hợp hai chiều đã tính sẵn của Elliptic.
 - `GET /monitoring`: số request, latency, PSI phân phối điểm.
 - `GET /health`.
 

@@ -1,7 +1,8 @@
 """Graph features from the payment graph. A[i, j] = 1 means j spends an output of i (i → j).
 
 In-neighbours (inputs) are known when a transaction arrives; out-neighbours only appear later.
-So the realtime model uses `in_*` only; the end-of-step batch model also uses `out_*`.
+The API benchmark uses `in_*` among the features built here; batch also uses `out_*`.
+The source features supplied to the API benchmark have a separate availability limitation.
 """
 import numpy as np
 import pandas as pd

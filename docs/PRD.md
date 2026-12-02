@@ -9,7 +9,7 @@ Phát hiện giao dịch bất hợp pháp trên đồ thị thanh toán Bitcoin
 
 ## Mục tiêu
 1. So sánh trung thực: anomaly không giám sát, LightGBM, collective classification hai tầng, Random Forest, self-training.
-2. Realtime chỉ dùng thông tin có tại thời điểm giao dịch (cạnh vào); batch dùng cả cạnh ra. Không train/serve skew.
+2. Đánh giá khả năng dùng thông tin có tại thời điểm giao dịch, gồm cấu trúc cạnh vào. Benchmark/API minh họa cần parity. Việc triển khai thời gian thực cần kiểm tra nguồn và thời điểm của từng đặc trưng.
 3. API realtime có parity với offline, batch job, monitoring drift, Docker, CI.
 
 ## Không làm

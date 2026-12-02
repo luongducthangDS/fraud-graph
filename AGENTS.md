@@ -11,6 +11,11 @@ Dự án phủ phần Fraud Detection trong JD (ML, Graph, Anomaly, Semi-supervi
 - 12/11: regression gate trong CI, API key, log JSON, `/metrics`, `action: analyst_review`, sơ đồ Mermaid.
 - Việc tiếp theo: mục đầu tiên chưa tick trong `docs/TASKS.md`.
 
+## 2026-12-02 — Đánh giá Fraud Graph cho CV TPBank Data Scientist
+
+- `python -m fg.evaluate` chạy dữ liệu Elliptic theo fit 1–27, validation 28–34, test 35–49. Tải cảnh báo giới hạn ở 5% trên validation. Trên 16.670 giao dịch test có nhãn, AP local 0,759 và local + cạnh vào 0,756. Ở ngưỡng cố định của mô hình thứ hai, recall 68,3% trước bước 43 và 0% từ bước 43. Biểu đồ và kết quả tổng hợp ở `eval/`.
+- Benchmark/API ban đầu nhận cả đặc trưng tổng hợp hai chiều đã tính sẵn của Elliptic. Số AP 0,810 của benchmark cũ thuộc giao thức offline. Thí nghiệm chỉ dùng cấu trúc cạnh vào giúp tách phần có thể kiểm chứng từ đồ thị. README và tài liệu API nêu rõ giới hạn này.
+
 ## Gotchas
 - Dùng `.venv` riêng; `python` mặc định của shell là venv DocuMindAI.
 - Test hạ `train.N_TREES` xuống 50, đừng bỏ.
