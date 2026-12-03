@@ -10,7 +10,7 @@ import numpy as np
 import pandas as pd
 from sklearn.metrics import average_precision_score, precision_recall_curve
 
-from fg import data, graph, train
+from fg import data, graph, monitoring_replay, train
 
 VALIDATION_START = 28
 ALERT_BUDGET = 0.05
@@ -71,7 +71,7 @@ def paired_step_bootstrap(labels, first, second, steps, seed, reps=1000):
             "percentile_95": np.quantile(deltas, [0.025, 0.975]).tolist()}
 
 
-def evaluate(nodes, edges, seed=0, jobs=2):
+def evaluate(nodes, edges, seed=0, jobs=2, *, replay=None):
     labels = nodes["y"].to_numpy(int)
     steps = nodes["ts"].to_numpy(int)
     fit = (steps < VALIDATION_START) & (labels >= 0)
@@ -92,6 +92,11 @@ def evaluate(nodes, edges, seed=0, jobs=2):
         val_scores = model.predict_proba(features.loc[validate])[:, 1]
         threshold = threshold_at_budget(val_scores, ALERT_BUDGET)
         test_scores = model.predict_proba(features.loc[test])[:, 1]
+        if replay is not None and name in ("local", "local_and_inputs"):
+            replay[name] = monitoring_replay.replay_model(
+                nodes.loc[test, "txId"].to_numpy(), steps[test], labels[test], test_scores,
+                val_scores, threshold, ALERT_BUDGET,
+            )
         scores[name] = test_scores[labels[test] >= 0]
         precision, recall, _ = precision_recall_curve(labels[labeled_test], scores[name])
         plot_points = np.unique(np.linspace(0, len(recall) - 1, min(512, len(recall)), dtype=int))
@@ -122,11 +127,17 @@ def evaluate(nodes, edges, seed=0, jobs=2):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, default=OUTPUT)
+    parser.add_argument("--monitoring-output", type=Path, help="Write the aggregate review queue replay.")
     parser.add_argument("--jobs", type=int, default=2)
     args = parser.parse_args()
-    report = evaluate(*data.load(), jobs=args.jobs)
+    replay = {} if args.monitoring_output else None
+    report = evaluate(*data.load(), jobs=args.jobs, replay=replay)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(report, indent=2, allow_nan=False) + "\n", encoding="utf-8")
+    if args.monitoring_output:
+        monitoring = {"split": report["split"], "review_budget": ALERT_BUDGET, "models": replay}
+        args.monitoring_output.parent.mkdir(parents=True, exist_ok=True)
+        args.monitoring_output.write_text(json.dumps(monitoring, indent=2, allow_nan=False) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":

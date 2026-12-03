@@ -1,0 +1,1038 @@
+{
+  "split": {
+    "fit_steps": [
+      1,
+      27
+    ],
+    "validation_steps": [
+      28,
+      34
+    ],
+    "test_steps": [
+      35,
+      49
+    ],
+    "fit_labeled": 24923,
+    "test_labeled": 16670,
+    "test_positive": 1083
+  },
+  "review_budget": 0.05,
+  "models": {
+    "local": {
+      "threshold_from_validation": 0.9833896218555095,
+      "validation_alert_rate": 0.04997896114825377,
+      "phases": {
+        "before_43": {
+          "average_precision": 0.8880514810346957,
+          "fixed": {
+            "transactions": 37820,
+            "labeled": 9983,
+            "positives": 914,
+            "alerts": 1519,
+            "alert_rate": 0.04016393442622951,
+            "alerts_unknown": 890,
+            "positives_caught": 629,
+            "precision_labeled": 1.0,
+            "recall_labeled": 0.688183807439825
+          },
+          "batch": {
+            "transactions": 37820,
+            "labeled": 9983,
+            "positives": 914,
+            "alerts": 1889,
+            "alert_rate": 0.04994711792702274,
+            "alerts_unknown": 1222,
+            "positives_caught": 650,
+            "precision_labeled": 0.974512743628186,
+            "recall_labeled": 0.7111597374179431
+          }
+        },
+        "from_43": {
+          "average_precision": 0.036171978793909404,
+          "fixed": {
+            "transactions": 29684,
+            "labeled": 6687,
+            "positives": 169,
+            "alerts": 295,
+            "alert_rate": 0.009938013744778332,
+            "alerts_unknown": 290,
+            "positives_caught": 0,
+            "precision_labeled": 0.0,
+            "recall_labeled": 0.0
+          },
+          "batch": {
+            "transactions": 29684,
+            "labeled": 6687,
+            "positives": 169,
+            "alerts": 1480,
+            "alert_rate": 0.04985850963482011,
+            "alerts_unknown": 1437,
+            "positives_caught": 2,
+            "precision_labeled": 0.046511627906976744,
+            "recall_labeled": 0.011834319526627219
+          }
+        }
+      },
+      "windows": [
+        {
+          "step": 35,
+          "workload_signal": "within_band",
+          "score_psi": 0.055973332963082226,
+          "score_p50": 0.00323196052438518,
+          "score_p95": 0.8994229944297892,
+          "average_precision": 0.9780231838066482,
+          "fixed": {
+            "transactions": 5507,
+            "labeled": 1341,
+            "positives": 182,
+            "alerts": 223,
+            "alert_rate": 0.04049391683312148,
+            "alerts_unknown": 75,
+            "positives_caught": 148,
+            "precision_labeled": 1.0,
+            "recall_labeled": 0.8131868131868132
+          },
+          "batch": {
+            "transactions": 5507,
+            "labeled": 1341,
+            "positives": 182,
+            "alerts": 275,
+            "alert_rate": 0.04993644452514981,
+            "alerts_unknown": 121,
+            "positives_caught": 153,
+            "precision_labeled": 0.9935064935064936,
+            "recall_labeled": 0.8406593406593407
+          }
+        },
+        {
+          "step": 36,
+          "workload_signal": "within_band",
+          "score_psi": 0.14446347574669383,
+          "score_p50": 0.0024708406256236993,
+          "score_p95": 0.6640808530295458,
+          "average_precision": 0.9698049770484378,
+          "fixed": {
+            "transactions": 6393,
+            "labeled": 1708,
+            "positives": 33,
+            "alerts": 201,
+            "alert_rate": 0.03144063819802909,
+            "alerts_unknown": 171,
+            "positives_caught": 30,
+            "precision_labeled": 1.0,
+            "recall_labeled": 0.9090909090909091
+          },
+          "batch": {
+            "transactions": 6393,
+            "labeled": 1708,
+            "positives": 33,
+            "alerts": 319,
+            "alert_rate": 0.04989832629438448,
+            "alerts_unknown": 279,
+            "positives_caught": 31,
+            "precision_labeled": 0.775,
+            "recall_labeled": 0.9393939393939394
+          }
+        },
+        {
+          "step": 37,
+          "workload_signal": "below_band",
+          "score_psi": 0.33460658247135355,
+          "score_p50": 0.0009620777229416789,
+          "score_p95": 0.307022193723812,
+          "average_precision": 0.802326650509755,
+          "fixed": {
+            "transactions": 3306,
+            "labeled": 498,
+            "positives": 40,
+            "alerts": 72,
+            "alert_rate": 0.021778584392014518,
+            "alerts_unknown": 55,
+            "positives_caught": 17,
+            "precision_labeled": 1.0,
+            "recall_labeled": 0.425
+          },
+          "batch": {
+            "transactions": 3306,
+            "labeled": 498,
+            "positives": 40,
+            "alerts": 165,
+            "alert_rate": 0.0499092558983666,
+            "alerts_unknown": 138,
+            "positives_caught": 22,
+            "precision_labeled": 0.8148148148148148,
+            "recall_labeled": 0.55
+          }
+        },
+        {
+          "step": 38,
+          "workload_signal": "within_band",
+          "score_psi": 0.07720102208019862,
+          "score_p50": 0.0029386786783964615,
+          "score_p95": 0.9939004706397472,
+          "average_precision": 0.9416710784356033,
+          "fixed": {
+            "transactions": 2891,
+            "labeled": 756,
+            "positives": 111,
+            "alerts": 174,
+            "alert_rate": 0.06018678657903839,
+            "alerts_unknown": 87,
+            "positives_caught": 87,
+            "precision_labeled": 1.0,
+            "recall_labeled": 0.7837837837837838
+          },
+          "batch": {
+            "transactions": 2891,
+            "labeled": 756,
+            "positives": 111,
+            "alerts": 144,
+            "alert_rate": 0.049809754410238674,
+            "alerts_unknown": 59,
+            "positives_caught": 85,
+            "precision_labeled": 1.0,
+            "recall_labeled": 0.7657657657657657
+          }
+        },
+        {
+          "step": 39,
+          "workload_signal": "within_band",
+          "score_psi": 0.20237151128889344,
+          "score_p50": 0.004993732716901693,
+          "score_p95": 0.9931642650259678,
+          "average_precision": 0.9025009821793823,
+          "fixed": {
+            "transactions": 2760,
+            "labeled": 1183,
+            "positives": 81,
+            "alerts": 182,
+            "alert_rate": 0.06594202898550725,
+            "alerts_unknown": 124,
+            "positives_caught": 58,
+            "precision_labeled": 1.0,
+            "recall_labeled": 0.7160493827160493
+          },
+          "batch": {
+            "transactions": 2760,
+            "labeled": 1183,
+            "positives": 81,
+            "alerts": 138,
+            "alert_rate": 0.05,
+            "alerts_unknown": 87,
+            "positives_caught": 51,
+            "precision_labeled": 1.0,
+            "recall_labeled": 0.6296296296296297
+          }
+        },
+        {
+          "step": 40,
+          "workload_signal": "within_band",
+          "score_psi": 0.04639900858965764,
+          "score_p50": 0.005686534608360967,
+          "score_p95": 0.9060433349143353,
+          "average_precision": 0.7139872742779103,
+          "fixed": {
+            "transactions": 4481,
+            "labeled": 1211,
+            "positives": 112,
+            "alerts": 159,
+            "alert_rate": 0.03548315108234769,
+            "alerts_unknown": 108,
+            "positives_caught": 51,
+            "precision_labeled": 1.0,
+            "recall_labeled": 0.45535714285714285
+          },
+          "batch": {
+            "transactions": 4481,
+            "labeled": 1211,
+            "positives": 112,
+            "alerts": 224,
+            "alert_rate": 0.0499888417763892,
+            "alerts_unknown": 169,
+            "positives_caught": 54,
+            "precision_labeled": 0.9818181818181818,
+            "recall_labeled": 0.48214285714285715
+          }
+        },
+        {
+          "step": 41,
+          "workload_signal": "within_band",
+          "score_psi": 0.08258032859503603,
+          "score_p50": 0.010441030356884623,
+          "score_p95": 0.9373707425800281,
+          "average_precision": 0.9345252267368951,
+          "fixed": {
+            "transactions": 5342,
+            "labeled": 1132,
+            "positives": 116,
+            "alerts": 206,
+            "alert_rate": 0.038562336203669036,
+            "alerts_unknown": 120,
+            "positives_caught": 86,
+            "precision_labeled": 1.0,
+            "recall_labeled": 0.7413793103448276
+          },
+          "batch": {
+            "transactions": 5342,
+            "labeled": 1132,
+            "positives": 116,
+            "alerts": 267,
+            "alert_rate": 0.04998128041931861,
+            "alerts_unknown": 174,
+            "positives_caught": 93,
+            "precision_labeled": 1.0,
+            "recall_labeled": 0.8017241379310345
+          }
+        },
+        {
+          "step": 42,
+          "workload_signal": "within_band",
+          "score_psi": 0.05133097136434924,
+          "score_p50": 0.003856221371127487,
+          "score_p95": 0.9584321708088627,
+          "average_precision": 0.8693951015949455,
+          "fixed": {
+            "transactions": 7140,
+            "labeled": 2154,
+            "positives": 239,
+            "alerts": 302,
+            "alert_rate": 0.042296918767507005,
+            "alerts_unknown": 150,
+            "positives_caught": 152,
+            "precision_labeled": 1.0,
+            "recall_labeled": 0.6359832635983264
+          },
+          "batch": {
+            "transactions": 7140,
+            "labeled": 2154,
+            "positives": 239,
+            "alerts": 357,
+            "alert_rate": 0.05,
+            "alerts_unknown": 195,
+            "positives_caught": 161,
+            "precision_labeled": 0.9938271604938271,
+            "recall_labeled": 0.6736401673640168
+          }
+        },
+        {
+          "step": 43,
+          "workload_signal": "below_band",
+          "score_psi": 0.22713395401644293,
+          "score_p50": 0.003388708610590975,
+          "score_p95": 0.3636924840821916,
+          "average_precision": 0.03617171134864318,
+          "fixed": {
+            "transactions": 5063,
+            "labeled": 1370,
+            "positives": 24,
+            "alerts": 20,
+            "alert_rate": 0.003950227138060439,
+            "alerts_unknown": 20,
+            "positives_caught": 0,
+            "precision_labeled": null,
+            "recall_labeled": 0.0
+          },
+          "batch": {
+            "transactions": 5063,
+            "labeled": 1370,
+            "positives": 24,
+            "alerts": 253,
+            "alert_rate": 0.049970373296464546,
+            "alerts_unknown": 242,
+            "positives_caught": 0,
+            "precision_labeled": 0.0,
+            "recall_labeled": 0.0
+          }
+        },
+        {
+          "step": 44,
+          "workload_signal": "below_band",
+          "score_psi": 0.08012506892054573,
+          "score_p50": 0.005356170157537131,
+          "score_p95": 0.6307500344212924,
+          "average_precision": 0.052331906680142266,
+          "fixed": {
+            "transactions": 4975,
+            "labeled": 1591,
+            "positives": 24,
+            "alerts": 41,
+            "alert_rate": 0.008241206030150754,
+            "alerts_unknown": 38,
+            "positives_caught": 0,
+            "precision_labeled": 0.0,
+            "recall_labeled": 0.0
+          },
+          "batch": {
+            "transactions": 4975,
+            "labeled": 1591,
+            "positives": 24,
+            "alerts": 248,
+            "alert_rate": 0.04984924623115578,
+            "alerts_unknown": 236,
+            "positives_caught": 1,
+            "precision_labeled": 0.08333333333333333,
+            "recall_labeled": 0.041666666666666664
+          }
+        },
+        {
+          "step": 45,
+          "workload_signal": "below_band",
+          "score_psi": 0.12117858058356237,
+          "score_p50": 0.0034118069889173407,
+          "score_p95": 0.487387693779259,
+          "average_precision": 0.010925474944856637,
+          "fixed": {
+            "transactions": 5598,
+            "labeled": 1221,
+            "positives": 5,
+            "alerts": 71,
+            "alert_rate": 0.012683101107538406,
+            "alerts_unknown": 70,
+            "positives_caught": 0,
+            "precision_labeled": 0.0,
+            "recall_labeled": 0.0
+          },
+          "batch": {
+            "transactions": 5598,
+            "labeled": 1221,
+            "positives": 5,
+            "alerts": 279,
+            "alert_rate": 0.04983922829581994,
+            "alerts_unknown": 270,
+            "positives_caught": 0,
+            "precision_labeled": 0.0,
+            "recall_labeled": 0.0
+          }
+        },
+        {
+          "step": 46,
+          "workload_signal": "below_band",
+          "score_psi": 0.1465053091189977,
+          "score_p50": 0.006526677750320781,
+          "score_p95": 0.7488557279451972,
+          "average_precision": 0.2565789473684211,
+          "fixed": {
+            "transactions": 3519,
+            "labeled": 712,
+            "positives": 2,
+            "alerts": 40,
+            "alert_rate": 0.011366865586814436,
+            "alerts_unknown": 39,
+            "positives_caught": 0,
+            "precision_labeled": 0.0,
+            "recall_labeled": 0.0
+          },
+          "batch": {
+            "transactions": 3519,
+            "labeled": 712,
+            "positives": 2,
+            "alerts": 175,
+            "alert_rate": 0.049730036942313156,
+            "alerts_unknown": 173,
+            "positives_caught": 1,
+            "precision_labeled": 0.5,
+            "recall_labeled": 0.5
+          }
+        },
+        {
+          "step": 47,
+          "workload_signal": "below_band",
+          "score_psi": 0.10699004117745646,
+          "score_p50": 0.0049509260355906125,
+          "score_p95": 0.5818096271030677,
+          "average_precision": 0.03337313663468704,
+          "fixed": {
+            "transactions": 5121,
+            "labeled": 846,
+            "positives": 22,
+            "alerts": 83,
+            "alert_rate": 0.016207771919546962,
+            "alerts_unknown": 83,
+            "positives_caught": 0,
+            "precision_labeled": null,
+            "recall_labeled": 0.0
+          },
+          "batch": {
+            "transactions": 5121,
+            "labeled": 846,
+            "positives": 22,
+            "alerts": 256,
+            "alert_rate": 0.04999023628197618,
+            "alerts_unknown": 251,
+            "positives_caught": 0,
+            "precision_labeled": 0.0,
+            "recall_labeled": 0.0
+          }
+        },
+        {
+          "step": 48,
+          "workload_signal": "below_band",
+          "score_psi": 0.1331911128268338,
+          "score_p50": 0.008953314651482212,
+          "score_p95": 0.6337464699471742,
+          "average_precision": 0.14437422358325783,
+          "fixed": {
+            "transactions": 2954,
+            "labeled": 471,
+            "positives": 36,
+            "alerts": 24,
+            "alert_rate": 0.008124576844955992,
+            "alerts_unknown": 24,
+            "positives_caught": 0,
+            "precision_labeled": null,
+            "recall_labeled": 0.0
+          },
+          "batch": {
+            "transactions": 2954,
+            "labeled": 471,
+            "positives": 36,
+            "alerts": 147,
+            "alert_rate": 0.04976303317535545,
+            "alerts_unknown": 145,
+            "positives_caught": 0,
+            "precision_labeled": 0.0,
+            "recall_labeled": 0.0
+          }
+        },
+        {
+          "step": 49,
+          "workload_signal": "below_band",
+          "score_psi": 0.12750219164278082,
+          "score_p50": 0.008979766230814628,
+          "score_p95": 0.6854577388773845,
+          "average_precision": 0.2145219105700042,
+          "fixed": {
+            "transactions": 2454,
+            "labeled": 476,
+            "positives": 56,
+            "alerts": 16,
+            "alert_rate": 0.006519967400162999,
+            "alerts_unknown": 16,
+            "positives_caught": 0,
+            "precision_labeled": null,
+            "recall_labeled": 0.0
+          },
+          "batch": {
+            "transactions": 2454,
+            "labeled": 476,
+            "positives": 56,
+            "alerts": 122,
+            "alert_rate": 0.04971475142624287,
+            "alerts_unknown": 120,
+            "positives_caught": 0,
+            "precision_labeled": 0.0,
+            "recall_labeled": 0.0
+          }
+        }
+      ]
+    },
+    "local_and_inputs": {
+      "threshold_from_validation": 0.987581614091962,
+      "validation_alert_rate": 0.04997896114825377,
+      "phases": {
+        "before_43": {
+          "average_precision": 0.8855466465208361,
+          "fixed": {
+            "transactions": 37820,
+            "labeled": 9983,
+            "positives": 914,
+            "alerts": 1531,
+            "alert_rate": 0.04048122686409307,
+            "alerts_unknown": 907,
+            "positives_caught": 624,
+            "precision_labeled": 1.0,
+            "recall_labeled": 0.6827133479212254
+          },
+          "batch": {
+            "transactions": 37820,
+            "labeled": 9983,
+            "positives": 914,
+            "alerts": 1889,
+            "alert_rate": 0.04994711792702274,
+            "alerts_unknown": 1233,
+            "positives_caught": 648,
+            "precision_labeled": 0.9878048780487805,
+            "recall_labeled": 0.7089715536105032
+          }
+        },
+        "from_43": {
+          "average_precision": 0.03538281120824343,
+          "fixed": {
+            "transactions": 29684,
+            "labeled": 6687,
+            "positives": 169,
+            "alerts": 281,
+            "alert_rate": 0.009466379194178682,
+            "alerts_unknown": 278,
+            "positives_caught": 0,
+            "precision_labeled": 0.0,
+            "recall_labeled": 0.0
+          },
+          "batch": {
+            "transactions": 29684,
+            "labeled": 6687,
+            "positives": 169,
+            "alerts": 1480,
+            "alert_rate": 0.04985850963482011,
+            "alerts_unknown": 1449,
+            "positives_caught": 2,
+            "precision_labeled": 0.06451612903225806,
+            "recall_labeled": 0.011834319526627219
+          }
+        }
+      },
+      "windows": [
+        {
+          "step": 35,
+          "workload_signal": "within_band",
+          "score_psi": 0.06721288438649267,
+          "score_p50": 0.0034261222785256806,
+          "score_p95": 0.9159593730044986,
+          "average_precision": 0.9772662886839948,
+          "fixed": {
+            "transactions": 5507,
+            "labeled": 1341,
+            "positives": 182,
+            "alerts": 225,
+            "alert_rate": 0.04085709097512257,
+            "alerts_unknown": 77,
+            "positives_caught": 148,
+            "precision_labeled": 1.0,
+            "recall_labeled": 0.8131868131868132
+          },
+          "batch": {
+            "transactions": 5507,
+            "labeled": 1341,
+            "positives": 182,
+            "alerts": 275,
+            "alert_rate": 0.04993644452514981,
+            "alerts_unknown": 122,
+            "positives_caught": 153,
+            "precision_labeled": 1.0,
+            "recall_labeled": 0.8406593406593407
+          }
+        },
+        {
+          "step": 36,
+          "workload_signal": "within_band",
+          "score_psi": 0.1514225177243635,
+          "score_p50": 0.0029339923524696167,
+          "score_p95": 0.6174000887141596,
+          "average_precision": 0.9681738015071346,
+          "fixed": {
+            "transactions": 6393,
+            "labeled": 1708,
+            "positives": 33,
+            "alerts": 202,
+            "alert_rate": 0.031597059283591425,
+            "alerts_unknown": 172,
+            "positives_caught": 30,
+            "precision_labeled": 1.0,
+            "recall_labeled": 0.9090909090909091
+          },
+          "batch": {
+            "transactions": 6393,
+            "labeled": 1708,
+            "positives": 33,
+            "alerts": 319,
+            "alert_rate": 0.04989832629438448,
+            "alerts_unknown": 282,
+            "positives_caught": 31,
+            "precision_labeled": 0.8378378378378378,
+            "recall_labeled": 0.9393939393939394
+          }
+        },
+        {
+          "step": 37,
+          "workload_signal": "below_band",
+          "score_psi": 0.3938552267844183,
+          "score_p50": 0.001415774391584406,
+          "score_p95": 0.32406967270283293,
+          "average_precision": 0.78090925510532,
+          "fixed": {
+            "transactions": 3306,
+            "labeled": 498,
+            "positives": 40,
+            "alerts": 72,
+            "alert_rate": 0.021778584392014518,
+            "alerts_unknown": 54,
+            "positives_caught": 18,
+            "precision_labeled": 1.0,
+            "recall_labeled": 0.45
+          },
+          "batch": {
+            "transactions": 3306,
+            "labeled": 498,
+            "positives": 40,
+            "alerts": 165,
+            "alert_rate": 0.0499092558983666,
+            "alerts_unknown": 142,
+            "positives_caught": 21,
+            "precision_labeled": 0.9130434782608695,
+            "recall_labeled": 0.525
+          }
+        },
+        {
+          "step": 38,
+          "workload_signal": "within_band",
+          "score_psi": 0.12185708985026257,
+          "score_p50": 0.0034741068115783607,
+          "score_p95": 0.9946406830321337,
+          "average_precision": 0.9416442132459257,
+          "fixed": {
+            "transactions": 2891,
+            "labeled": 756,
+            "positives": 111,
+            "alerts": 172,
+            "alert_rate": 0.059494984434451746,
+            "alerts_unknown": 85,
+            "positives_caught": 87,
+            "precision_labeled": 1.0,
+            "recall_labeled": 0.7837837837837838
+          },
+          "batch": {
+            "transactions": 2891,
+            "labeled": 756,
+            "positives": 111,
+            "alerts": 144,
+            "alert_rate": 0.049809754410238674,
+            "alerts_unknown": 58,
+            "positives_caught": 86,
+            "precision_labeled": 1.0,
+            "recall_labeled": 0.7747747747747747
+          }
+        },
+        {
+          "step": 39,
+          "workload_signal": "within_band",
+          "score_psi": 0.19602861761983933,
+          "score_p50": 0.0055047906565433725,
+          "score_p95": 0.995031904494646,
+          "average_precision": 0.9076646175230904,
+          "fixed": {
+            "transactions": 2760,
+            "labeled": 1183,
+            "positives": 81,
+            "alerts": 180,
+            "alert_rate": 0.06521739130434782,
+            "alerts_unknown": 121,
+            "positives_caught": 59,
+            "precision_labeled": 1.0,
+            "recall_labeled": 0.7283950617283951
+          },
+          "batch": {
+            "transactions": 2760,
+            "labeled": 1183,
+            "positives": 81,
+            "alerts": 138,
+            "alert_rate": 0.05,
+            "alerts_unknown": 91,
+            "positives_caught": 47,
+            "precision_labeled": 1.0,
+            "recall_labeled": 0.5802469135802469
+          }
+        },
+        {
+          "step": 40,
+          "workload_signal": "within_band",
+          "score_psi": 0.028097220327995994,
+          "score_p50": 0.006433084658111612,
+          "score_p95": 0.9081957880310754,
+          "average_precision": 0.7128629672310371,
+          "fixed": {
+            "transactions": 4481,
+            "labeled": 1211,
+            "positives": 112,
+            "alerts": 156,
+            "alert_rate": 0.03481365766569962,
+            "alerts_unknown": 108,
+            "positives_caught": 48,
+            "precision_labeled": 1.0,
+            "recall_labeled": 0.42857142857142855
+          },
+          "batch": {
+            "transactions": 4481,
+            "labeled": 1211,
+            "positives": 112,
+            "alerts": 224,
+            "alert_rate": 0.0499888417763892,
+            "alerts_unknown": 167,
+            "positives_caught": 57,
+            "precision_labeled": 1.0,
+            "recall_labeled": 0.5089285714285714
+          }
+        },
+        {
+          "step": 41,
+          "workload_signal": "within_band",
+          "score_psi": 0.08352992222015858,
+          "score_p50": 0.011297374318257943,
+          "score_p95": 0.94811125832802,
+          "average_precision": 0.9388293190072565,
+          "fixed": {
+            "transactions": 5342,
+            "labeled": 1132,
+            "positives": 116,
+            "alerts": 211,
+            "alert_rate": 0.039498315237738675,
+            "alerts_unknown": 128,
+            "positives_caught": 83,
+            "precision_labeled": 1.0,
+            "recall_labeled": 0.7155172413793104
+          },
+          "batch": {
+            "transactions": 5342,
+            "labeled": 1132,
+            "positives": 116,
+            "alerts": 267,
+            "alert_rate": 0.04998128041931861,
+            "alerts_unknown": 175,
+            "positives_caught": 92,
+            "precision_labeled": 1.0,
+            "recall_labeled": 0.7931034482758621
+          }
+        },
+        {
+          "step": 42,
+          "workload_signal": "within_band",
+          "score_psi": 0.0657375452057531,
+          "score_p50": 0.004193243521156385,
+          "score_p95": 0.9714960433521665,
+          "average_precision": 0.8583173026066289,
+          "fixed": {
+            "transactions": 7140,
+            "labeled": 2154,
+            "positives": 239,
+            "alerts": 313,
+            "alert_rate": 0.0438375350140056,
+            "alerts_unknown": 162,
+            "positives_caught": 151,
+            "precision_labeled": 1.0,
+            "recall_labeled": 0.6317991631799164
+          },
+          "batch": {
+            "transactions": 7140,
+            "labeled": 2154,
+            "positives": 239,
+            "alerts": 357,
+            "alert_rate": 0.05,
+            "alerts_unknown": 196,
+            "positives_caught": 161,
+            "precision_labeled": 1.0,
+            "recall_labeled": 0.6736401673640168
+          }
+        },
+        {
+          "step": 43,
+          "workload_signal": "below_band",
+          "score_psi": 0.25613967506914637,
+          "score_p50": 0.0033490662598318435,
+          "score_p95": 0.41258605255895253,
+          "average_precision": 0.03747868611224092,
+          "fixed": {
+            "transactions": 5063,
+            "labeled": 1370,
+            "positives": 24,
+            "alerts": 19,
+            "alert_rate": 0.0037527157811574167,
+            "alerts_unknown": 19,
+            "positives_caught": 0,
+            "precision_labeled": null,
+            "recall_labeled": 0.0
+          },
+          "batch": {
+            "transactions": 5063,
+            "labeled": 1370,
+            "positives": 24,
+            "alerts": 253,
+            "alert_rate": 0.049970373296464546,
+            "alerts_unknown": 245,
+            "positives_caught": 0,
+            "precision_labeled": 0.0,
+            "recall_labeled": 0.0
+          }
+        },
+        {
+          "step": 44,
+          "workload_signal": "below_band",
+          "score_psi": 0.08232693884454681,
+          "score_p50": 0.0057922727598595635,
+          "score_p95": 0.6403300603328999,
+          "average_precision": 0.050733950839951455,
+          "fixed": {
+            "transactions": 4975,
+            "labeled": 1591,
+            "positives": 24,
+            "alerts": 43,
+            "alert_rate": 0.00864321608040201,
+            "alerts_unknown": 41,
+            "positives_caught": 0,
+            "precision_labeled": 0.0,
+            "recall_labeled": 0.0
+          },
+          "batch": {
+            "transactions": 4975,
+            "labeled": 1591,
+            "positives": 24,
+            "alerts": 248,
+            "alert_rate": 0.04984924623115578,
+            "alerts_unknown": 240,
+            "positives_caught": 1,
+            "precision_labeled": 0.125,
+            "recall_labeled": 0.041666666666666664
+          }
+        },
+        {
+          "step": 45,
+          "workload_signal": "below_band",
+          "score_psi": 0.11507243470133897,
+          "score_p50": 0.003537670335955258,
+          "score_p95": 0.4615963459317128,
+          "average_precision": 0.01605307698819257,
+          "fixed": {
+            "transactions": 5598,
+            "labeled": 1221,
+            "positives": 5,
+            "alerts": 70,
+            "alert_rate": 0.012504465880671669,
+            "alerts_unknown": 69,
+            "positives_caught": 0,
+            "precision_labeled": 0.0,
+            "recall_labeled": 0.0
+          },
+          "batch": {
+            "transactions": 5598,
+            "labeled": 1221,
+            "positives": 5,
+            "alerts": 279,
+            "alert_rate": 0.04983922829581994,
+            "alerts_unknown": 270,
+            "positives_caught": 0,
+            "precision_labeled": 0.0,
+            "recall_labeled": 0.0
+          }
+        },
+        {
+          "step": 46,
+          "workload_signal": "below_band",
+          "score_psi": 0.14512323194027665,
+          "score_p50": 0.006881201149592738,
+          "score_p95": 0.7586793215152574,
+          "average_precision": 0.25763358778625955,
+          "fixed": {
+            "transactions": 3519,
+            "labeled": 712,
+            "positives": 2,
+            "alerts": 31,
+            "alert_rate": 0.008809320829781187,
+            "alerts_unknown": 31,
+            "positives_caught": 0,
+            "precision_labeled": null,
+            "recall_labeled": 0.0
+          },
+          "batch": {
+            "transactions": 3519,
+            "labeled": 712,
+            "positives": 2,
+            "alerts": 175,
+            "alert_rate": 0.049730036942313156,
+            "alerts_unknown": 173,
+            "positives_caught": 1,
+            "precision_labeled": 0.5,
+            "recall_labeled": 0.5
+          }
+        },
+        {
+          "step": 47,
+          "workload_signal": "below_band",
+          "score_psi": 0.0954038799087011,
+          "score_p50": 0.005304160927722696,
+          "score_p95": 0.6029049977470278,
+          "average_precision": 0.03136648005567289,
+          "fixed": {
+            "transactions": 5121,
+            "labeled": 846,
+            "positives": 22,
+            "alerts": 78,
+            "alert_rate": 0.015231400117164616,
+            "alerts_unknown": 78,
+            "positives_caught": 0,
+            "precision_labeled": null,
+            "recall_labeled": 0.0
+          },
+          "batch": {
+            "transactions": 5121,
+            "labeled": 846,
+            "positives": 22,
+            "alerts": 256,
+            "alert_rate": 0.04999023628197618,
+            "alerts_unknown": 255,
+            "positives_caught": 0,
+            "precision_labeled": 0.0,
+            "recall_labeled": 0.0
+          }
+        },
+        {
+          "step": 48,
+          "workload_signal": "below_band",
+          "score_psi": 0.1255895328698063,
+          "score_p50": 0.008664575234994438,
+          "score_p95": 0.604473424883393,
+          "average_precision": 0.1148470925305368,
+          "fixed": {
+            "transactions": 2954,
+            "labeled": 471,
+            "positives": 36,
+            "alerts": 26,
+            "alert_rate": 0.008801624915368992,
+            "alerts_unknown": 26,
+            "positives_caught": 0,
+            "precision_labeled": null,
+            "recall_labeled": 0.0
+          },
+          "batch": {
+            "transactions": 2954,
+            "labeled": 471,
+            "positives": 36,
+            "alerts": 147,
+            "alert_rate": 0.04976303317535545,
+            "alerts_unknown": 145,
+            "positives_caught": 0,
+            "precision_labeled": 0.0,
+            "recall_labeled": 0.0
+          }
+        },
+        {
+          "step": 49,
+          "workload_signal": "below_band",
+          "score_psi": 0.10756608153516614,
+          "score_p50": 0.00710165815675029,
+          "score_p95": 0.6809510301820644,
+          "average_precision": 0.20982497097834069,
+          "fixed": {
+            "transactions": 2454,
+            "labeled": 476,
+            "positives": 56,
+            "alerts": 14,
+            "alert_rate": 0.0057049714751426246,
+            "alerts_unknown": 14,
+            "positives_caught": 0,
+            "precision_labeled": null,
+            "recall_labeled": 0.0
+          },
+          "batch": {
+            "transactions": 2454,
+            "labeled": 476,
+            "positives": 56,
+            "alerts": 122,
+            "alert_rate": 0.04971475142624287,
+            "alerts_unknown": 121,
+            "positives_caught": 0,
+            "precision_labeled": 0.0,
+            "recall_labeled": 0.0
+          }
+        }
+      ]
+    }
+  }
+}

@@ -11,7 +11,7 @@ Kết quả test (step 35–49, `artifacts/report.json`, train lại 12/11 ra đ
 Đã kiểm: `pytest` 8 passed; `python -m fg.gate` PASS; parity API/offline trên 200 giao dịch thật, sai lệch tối đa 1,3e-4; latency p50 23 ms. `python -m fg.train` 1.289 s (12/11). `docker run` với `FG_API_KEY`: thiếu key 401, `/score` trả `action` + `model_version`, `/metrics` có tỉ lệ cảnh báo; image 1,07 GB.
 
 ## Điểm yếu đã biết
-- Tỉ lệ cảnh báo trong `/metrics` là tín hiệu thô, chưa có ngưỡng báo động; chưa kiểm nó bắt được sự cố step 43 khi replay.
+- Tỷ lệ cảnh báo trong `/metrics` vẫn là tín hiệu thô. Replay nghiên cứu đã kiểm tra dải tải rà và PSI theo bước, tách khả năng phát hiện thiếu tải khỏi khả năng khôi phục recall. [Kết quả replay](MONITORING_REPLAY.md)
 - Online store và metrics trong bộ nhớ một tiến trình; Docker image nặng vì copy `store.parquet` ~36 MB + LightGBM.
 
 ## Bước tiếp theo

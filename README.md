@@ -20,6 +20,14 @@ Backtest trên Elliptic để trả lời hai câu hỏi. Đặc trưng cạnh v
 
 [Dữ liệu đánh giá tổng hợp](eval/evaluation.json) · [Mã đánh giá](fg/evaluate.py) · [Kiểm thử](tests/test_evaluate.py)
 
+### Điều tra vì sao recall về 0% từ bước 43
+
+![Tải rà soát, số ca phát hiện và chất lượng xếp hạng qua 15 bước test](eval/monitoring-replay.png)
+
+Với cùng mô hình local + cạnh vào, xếp lại hàng đợi để rà gần đủ 5% giao dịch mỗi bước chỉ phát hiện **2/169** ca bất hợp pháp có nhãn ở bước 43–49 (**1.480 lượt rà soát**). Ngưỡng cố định phát hiện **0/169** với **281 lượt**. AP giảm từ **0,886** ở bước 35–42 xuống **0,035** ở bước 43–49, cho thấy chất lượng xếp hạng cũng giảm.
+
+Tín hiệu tải rà soát dưới 2,5% báo ở cả bảy bước từ 43–49 và cũng báo ở bước 37. Nên dùng tín hiệu này để mở điều tra. Đánh giá chất lượng cần lấy mẫu xác minh cả giao dịch vào hàng đợi và giao dịch ngoài hàng đợi. [Phương pháp và giới hạn](docs/MONITORING_REPLAY.md) · [Số liệu từng bước](eval/monitoring-replay.json)
+
 ### Thiết kế đánh giá
 
 1. **Tách theo thời gian.** Fit bằng giao dịch đã có nhãn ở bước 1–27. Chọn ngưỡng bằng điểm của toàn bộ giao dịch bước 28–34, với giới hạn tối đa 5% được gửi rà soát. Giữ mô hình và ngưỡng cố định khi chấm bước 35–49.
@@ -37,11 +45,11 @@ API trả cờ `analyst_review` khi qua ngưỡng. Repo có batch scoring, theo 
 
 ```bash
 python -m pip install -r requirements.txt
-python -m fg.evaluate
+python -m fg.evaluate --monitoring-output eval/monitoring-replay.json
 python -m pytest -q
 python -m fg.gate
 ```
 
-`fg.evaluate` tải bản mirror Elliptic vào `data/raw/` nếu chưa có rồi ghi báo cáo tổng hợp. Để dựng lại hình, cài matplotlib và chạy `python eval/plot_evaluation.py`. [Nguồn dữ liệu Elliptic](https://arxiv.org/abs/1908.02591)
+`fg.evaluate` tải bản mirror Elliptic vào `data/raw/` nếu chưa có rồi ghi báo cáo tổng hợp. Để dựng lại hình, cài matplotlib và chạy `python eval/plot_evaluation.py` và `python eval/plot_monitoring.py`. [Nguồn dữ liệu Elliptic](https://arxiv.org/abs/1908.02591)
 
 Để tái tạo các artifact API và batch, chạy `python -m fg.train` trước khi chạy `uvicorn fg.api:app --port 8000` hoặc `python -m fg.batch 43 44`. Giao thức benchmark ban đầu có artifact riêng và regression gate riêng.
